@@ -1,0 +1,4 @@
+node_modules/
+dist/
+queue.json
+.DS_Store
